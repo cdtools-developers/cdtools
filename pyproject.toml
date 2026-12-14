@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61.0", "wheel"]
+requires = ["setuptools>=77.0.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,7 +7,8 @@ name = "cdtools-py"
 description = "Tools for coherent diffractive imaging and ptychography"
 readme = "README.md"
 requires-python = ">=3.9"
-license = { file = "LICENSE.txt" }
+license = "MIT"
+license-files = ["LICENSE.txt"]
 authors = [
 	{ name = "Abe Levitan", email = "abraham.levitan@psi.ch" },
 	{ name = "Dayne Y. Sasaki" },
@@ -21,8 +22,7 @@ maintainers = [
 keywords = ["ptychography", "CDI", "imaging", "torch", "differentiable"]
 classifiers = [
 	"Programming Language :: Python :: 3",
-	"Operating System :: OS Independent",
-	"License :: OSI Approved :: MIT License"
+	"Operating System :: OS Independent"
 ]
 urls = { "Homepage" = "https://github.com/cdtools-developers/cdtools", "Documentation" = "https://cdtools.readthedocs.io" }
 dependencies = [
